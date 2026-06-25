@@ -7,6 +7,11 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss)
 ![License](https://img.shields.io/badge/license-MIT-blue)
+[![Survey](https://img.shields.io/badge/GitHub-survey-2ea44f?logo=github)](https://github.com/topics/survey)
+[![Quiz](https://img.shields.io/badge/GitHub-quiz-2ea44f?logo=github)](https://github.com/topics/quiz)
+[![React](https://img.shields.io/badge/GitHub-react-2ea44f?logo=github)](https://github.com/topics/react)
+[![TypeScript](https://img.shields.io/badge/GitHub-typescript-2ea44f?logo=github)](https://github.com/topics/typescript)
+[![Touch Screen](https://img.shields.io/badge/GitHub-touch--screen-2ea44f?logo=github)](https://github.com/topics/touch-screen)
 
 ## 截图
 
