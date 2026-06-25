@@ -7,12 +7,12 @@
   "keywords": ["survey", "quiz", "questionnaire", "touch-screen", "react", "dnd-kit"],
   "repository": {
     "type": "git",
-    "url": ""
+    "url": "https://github.com/raycdut/Voxly.git"
   },
   "bugs": {
-    "url": ""
+    "url": "https://github.com/raycdut/Voxly/issues"
   },
-  "homepage": "",
+  "homepage": "https://github.com/raycdut/Voxly",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
